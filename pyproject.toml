@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "film-dust-cleaner"
+version = "1.5.0"
+description = "Local film scan dust, scratch and blemish cleaner with LaMa/NS inpainting"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Film Dust Cleaner contributors" }]
+keywords = ["film", "negative", "dust", "scratch", "inpainting", "lama", "opencv"]
+dependencies = [
+    "numpy>=1.24",
+    "opencv-python>=4.8",
+    "Pillow>=9.1",
+]
+
+[project.optional-dependencies]
+torch = ["torch>=2.0"]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools]
+py-modules = ["film_dust"]

@@ -1,0 +1,36 @@
+Film Dust Cleaner
+=================
+
+This project is released under the MIT License (see LICENSE).
+
+Third-party components
+---------------------
+
+The runtime uses the following open-source projects. Their licenses apply to
+their respective code and binaries:
+
+- Python — PSF License
+- NumPy — BSD-3-Clause
+- OpenCV / opencv-python — Apache-2.0
+- Pillow — HPND License
+- PyTorch — BSD-style license
+- LaMa (Large Mask Inpainting) — Apache-2.0 (upstream project)
+
+Model weights
+-------------
+
+This repository does **not** include the `big-lama.pt` model weights.
+`download_lama.py` downloads a TorchScript conversion of LaMa from a
+third-party distribution (simple-lama). Before redistributing the weights,
+check the upstream model card and license. The download script is intended
+for end users who obtain the weights themselves.
+
+The sample images in `sample/` are synthetic test images generated for this
+project; they are not real customer scans.
+
+Trademarks
+----------
+
+“Photoshop” is a trademark of Adobe. This project is not affiliated with or
+endorsed by Adobe; the name is used only to describe a similar interaction
+pattern.
