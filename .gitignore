@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+.gpu_torch/
+venv/
+
+# Local model weights (download separately)
+models/*.pt
+models/*.pth
+models/*.onnx
+models/*.safetensors
+
+# Temporary test/output files
+_test_tmp/
+*.log
+_*.png
+!_*/**/*.png
+
+# Local editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated documents
+README_dust.docx
+README_dust.pdf
