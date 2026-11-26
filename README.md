@@ -1,5 +1,7 @@
 # 底片除尘 · Film Dust Cleaner
 
+> 上游项目：[filmdust/film-dust-cleaner（Gitee）](https://gitee.com/filmdust/film-dust-cleaner)。本仓库从该项目导入，原作者与贡献者见提交历史。
+
 一个本地运行的胶片扫描件清理工具：检测并修复灰尘、污渍、划痕和局部污点，尽可能保留原始清晰度。
 
 **只改写需要修复的像素**，不做全图降噪、模糊、缩放或锐化。图片不上传，完全在本机处理。
